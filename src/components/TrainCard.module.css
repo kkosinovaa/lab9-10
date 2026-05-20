@@ -1,0 +1,83 @@
+.card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 20px 24px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    border-left: 4px solid var(--uz-blue-main);
+}
+
+.trainInfo {
+    flex: 1;
+}
+
+.number {
+    color: var(--uz-blue-main);
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.route {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.arrow {
+    color: var(--uz-text-gray);
+    margin: 0 8px;
+}
+
+.timeInfo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.timeBlock {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+.time {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--uz-text-dark);
+}
+
+.date {
+    font-size: 14px;
+    color: var(--uz-text-gray);
+}
+
+.duration {
+    font-size: 12px;
+    color: var(--uz-text-gray);
+    margin-top: 4px;
+}
+
+.actionBlock {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.bookBtn {
+    background-color: var(--uz-blue-main);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+.bookBtn:hover {
+    background-color: #003d73;
+}
