@@ -8,6 +8,11 @@ const TrainList = () => {
     const [to, setTo] = useState('');
     const [date, setDate] = useState('');
 
+    const handleSwap = () => {
+        setFrom(to);
+        setTo(from);
+    };
+
     const filteredTrains = trains.filter(train => {
         return (
             train.departureCity.toLowerCase().includes(from.toLowerCase()) &&
@@ -29,7 +34,7 @@ const TrainList = () => {
                     />
                 </div>
 
-                <div className={styles.swapIcon}>⇄</div>
+                <div className={styles.swapIcon} onClick={handleSwap}>⇄</div>
 
                 <div className={styles.inputGroup}>
                     <label>Куди</label>
