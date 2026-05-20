@@ -1,0 +1,22 @@
+.homeContainer {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 10px 20px;
+}
+
+.heroSection {
+    margin-bottom: 20px;
+}
+
+.heroSection h2 {
+    color: var(--uz-blue-dark);
+    margin: 0 0 6px 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.heroSection p {
+    color: var(--uz-text-gray);
+    margin: 0;
+    font-size: 15px;
+}
