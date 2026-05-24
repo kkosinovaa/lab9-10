@@ -1,8 +1,11 @@
 import React from 'react';
 import styles from './TrainCard.module.css';
+import { useNavigate } from 'react-router-dom';
 
-const TrainCard = ({train}) =>{
-    return(
+const TrainCard = ({train}) => {
+    const navigate = useNavigate();
+
+    return (
         <div className={styles.card}>
             <div className={styles.trainInfo}>
                 <div className={styles.number}>
@@ -21,12 +24,17 @@ const TrainCard = ({train}) =>{
                     <span className={styles.time}>{train.departureTime}</span>
                 </div>
                 <div className={styles.duration}>
-                   В дорозі: {train.duration}
+                    В дорозі: {train.duration}
                 </div>
             </div>
 
             <div className={styles.actionBlock}>
-                <button className={styles.bookBtn}>Вибрати місця</button>
+                <button
+                    className={styles.bookBtn}
+                    onClick={() => navigate(`/booking/${train.number}`)}
+                >
+                    Вибрати місця
+                </button>
             </div>
         </div>
     );
